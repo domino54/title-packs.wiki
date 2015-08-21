@@ -8,6 +8,7 @@ Specified modes and all libraries documentation (instructions) available soon.
 **Gamemodes**
 * [TrackMania² Knockout](https://github.com/domino54/title-packs/wiki/TrackMania%C2%B2-Knockout)
 * [TrackMania² Pursuit](https://github.com/domino54/title-packs/wiki/TrackMania%C2%B2-Pursuit)
+* [TrackMania² PursuitPRO](https://github.com/domino54/title-packs/wiki/TrackMania%C2%B2-PursuitPRO)
 
 **ManiaPlanet plugins**
 * [Evidence](https://github.com/domino54/title-packs/wiki/Evidence)
