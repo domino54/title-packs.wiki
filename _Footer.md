@@ -1,0 +1,1 @@
+**© 2015 domino54** - [Creative Commons BY-NC](https://creativecommons.org/licenses/by-nc/3.0/)
