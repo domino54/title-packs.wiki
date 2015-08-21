@@ -6,17 +6,18 @@ Documentation
 Specified modes and all libraries documentation (instructions) available soon.
 
 **Gamemodes**
-* [Pursuit](https://github.com/domino54/title-packs/wiki/Pursuit)
+* [TrackMania² Knockout](https://github.com/domino54/title-packs/wiki/TrackMania%C2%B2-Knockout)
+* [TrackMania² Pursuit](https://github.com/domino54/title-packs/wiki/TrackMania%C2%B2-Pursuit)
 
 **ManiaPlanet plugins**
 * [Evidence](https://github.com/domino54/title-packs/wiki/Evidence)
 
 **Libraries**
-* [Translations](https://github.com/domino54/title-packs/blob/master/Documentation/Translations.md)
-* [Sentence Bank](https://github.com/domino54/title-packs/blob/master/Documentation/SentenceBank.md)
+* [Translations](https://github.com/domino54/title-packs/wiki/Library-Translations)
+* [Sentence Bank](https://github.com/domino54/title-packs/wiki/Library-Sentence-Bank)
 
 **Tutorials**
-* [Custom Weapons Tutorial](https://github.com/domino54/title-packs/blob/master/Documentation/CustomWeapons.md)
+* [Custom weapons in modes](https://github.com/domino54/title-packs/wiki/Tutorial:-Custom-weapons-in-modes)
 
 Title Packs download
 --------------------
