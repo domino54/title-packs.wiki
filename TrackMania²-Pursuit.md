@@ -1,4 +1,4 @@
-![pursuit-header](http://dominolink.aq.pl/common/pursuit.jpg)
+![pursuit-header](http://dominolink.aq.pl/common/pursuit.jpg) 
 
 ### What is Pursuit?
 Pursuit is a simple gamemode, where players can interact with other cars. Players are split into two teams: **Thieves** and **Police**. Thieves have to hide from Police and Police has to catch all the Thieves.
