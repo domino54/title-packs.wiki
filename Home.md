@@ -1,4 +1,4 @@
-This repository contains all my public ManiaPlanet scripts and it's used to host simple manialinks. Feel free to run my modes on your servers, use various parts of the code or full libraries in your scripts and install editor plugins. If you're using my libraries, sign my name in credits of your project. Sharing my code without my name in it is a steal.
+This repository contains all my public ManiaPlanet scripts and it's used to host simple manialinks. Feel free to run my modes on your servers, use various parts of the code or full libraries in your scripts and install editor plugins. If you're using my libraries, sign my name in credits of your project. Sharing my code without my name in it is a steal. 
 
 Documentation
 ------------
