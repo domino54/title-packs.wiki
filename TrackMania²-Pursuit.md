@@ -17,7 +17,7 @@ If someone joins the game before first Policeman is choosed, he can start as Thi
 * Bind "Freelook" (rear camera view) to any key to to see opponents from behind you.
 * You can quickly remind the basic rules in Pause > Help menu.
 
-Mode is created by **domino54** from Poland. Contact me wia ManiaPlanet forum (en/pl only):
+Mode is created by **domino54** from Poland. Contact me via ManiaPlanet forum (en/pl only):
 https://forum.maniaplanet.com/ucp.php?i=pm&mode=compose&u=5031
 
 ---
