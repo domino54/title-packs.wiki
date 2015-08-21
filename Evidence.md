@@ -1,8 +1,3 @@
-# Evidence
-The first ever group-chat server controller for ManiaPlanet!
-
----
-
 ![evidence-header](http://dominolink.aq.pl/common/evidence-rc.png)
 
 ### What is Evidence?
