@@ -6,14 +6,14 @@ Documentation
 Specified modes and all libraries documentation (instructions) available soon.
 
 **Gamemodes**
-* [Pursuit](https://github.com/domino54/title-packs/blob/master/Documentation/Pursuit.md)
+* [Pursuit](https://github.com/domino54/title-packs/wiki/Pursuit)
+
+**ManiaPlanet plugins**
+* [Evidence](https://github.com/domino54/title-packs/wiki/Evidence)
 
 **Libraries**
 * [Translations](https://github.com/domino54/title-packs/blob/master/Documentation/Translations.md)
 * [Sentence Bank](https://github.com/domino54/title-packs/blob/master/Documentation/SentenceBank.md)
-
-**ManiaPlanet plugins**
-* [Map Constructor](https://github.com/domino54/title-packs/blob/master/Documentation/Evidence.md)
 
 **Tutorials**
 * [Custom Weapons Tutorial](https://github.com/domino54/title-packs/blob/master/Documentation/CustomWeapons.md)
